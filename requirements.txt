@@ -1,0 +1,4 @@
+ursina==6.1.2
+numpy>=1.21.0
+pillow>=8.0.0
+pygame>=2.0.0  # For sound effects and additional audio support
